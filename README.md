@@ -59,14 +59,6 @@ Use only the fresh test owner's individual private key with one 0x prefix. Never
 
 The deployer is the owner. Connect that same wallet on Sepolia and repeat section 3 with your Sepolia accounts. Each deployment creates a fresh contract and replaces that network's entry in web/networks.json. Back up the previous entry before redeployment. This JSON contains the public address, ABI, owner, transaction hash and explorer link. No manual frontend configuration is needed. Build again after deploying if serving web/dist.
 
-## 5. Submission
-
-Open the printed https://sepolia.etherscan.io/address/ link with your actual contract address appended, or use Contract on Etherscan in the app. Submit the full link or a screenshot showing the network, address and creation transaction. Capture the approved demo record if requested. For optional source verification, enter your Etherscan API key in .env, wait for indexing and replace ADDRESS below with the deployed 0x address.
-
-    npm.cmd run verify -- ADDRESS
-
-Share only the project source with web/networks.json and your evidence. Exclude .env, node_modules, cache, artifacts and web/dist. Do not zip your entire working folder with credentials inside.
-
 ## Troubleshooting
 
 - Network sepolia doesn't exist means the two mandatory root .env values were not loaded. Check for a hidden .txt extension.
