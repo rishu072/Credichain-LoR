@@ -1,5 +1,8 @@
 # Letterdesk | Letter of Recommendation DApp
 
+<img width="1414" height="1192" alt="image" src="https://github.com/user-attachments/assets/72373157-f755-45d2-8473-dcf3eca63c24" />
+
+
 Open the extracted LoR folder in VS Code. Use Terminal > New Terminal in the folder containing package.json. Commands below use Windows PowerShell. Install Node.js 22 LTS (22.12+), npm and the MetaMask browser extension. Use a separate test browser profile. Internet is required for dependencies and the first Solidity compiler download.
 
 ## 1. Install and check
@@ -58,6 +61,7 @@ Use only the fresh test owner's individual private key with one 0x prefix. Never
     npm.cmd run dev
 
 The deployer is the owner. Connect that same wallet on Sepolia and repeat section 3 with your Sepolia accounts. Each deployment creates a fresh contract and replaces that network's entry in web/networks.json. Back up the previous entry before redeployment. This JSON contains the public address, ABI, owner, transaction hash and explorer link. No manual frontend configuration is needed. Build again after deploying if serving web/dist.
+
 
 ## Troubleshooting
 
