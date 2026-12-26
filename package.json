@@ -1,0 +1,26 @@
+{
+  "name": "lor-dapp",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "chain": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "dev": "vite web",
+    "build": "vite build web",
+    "verify": "hardhat verify --network sepolia"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "ethers": "^6.14.0"
+  },
+  "devDependencies": {
+    "hardhat": "^2.26.3",
+    "@nomicfoundation/hardhat-ethers": "^3.1.0",
+    "@nomicfoundation/hardhat-verify": "^2.1.1",
+    "vite": "^6.3.5",
+    "dotenv": "^16.5.0"
+  }
+}
